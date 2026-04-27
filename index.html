@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo Tracker</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>Todo Tracker</h1>
+
+      <form id="todo-form" class="todo-form" autocomplete="off">
+        <label for="todo-input" class="sr-only">New todo</label>
+        <input
+          id="todo-input"
+          type="text"
+          placeholder="What do you need to do?"
+          maxlength="120"
+          required
+        />
+        <button type="submit">Add</button>
+      </form>
+
+      <section class="toolbar" aria-label="Todo filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="active">Active</button>
+        <button class="filter-btn" data-filter="completed">Completed</button>
+      </section>
+
+      <ul id="todo-list" class="todo-list" aria-live="polite"></ul>
+
+      <footer class="status-bar">
+        <span id="items-left">0 items left</span>
+        <button id="clear-completed" type="button">Clear completed</button>
+      </footer>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
